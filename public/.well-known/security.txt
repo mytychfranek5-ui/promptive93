@@ -1,0 +1,7 @@
+Contact: mailto:security@promptive.pl
+Contact: mailto:hello@promptive.pl
+Expires: 2027-08-06T00:00:00.000Z
+Preferred-Languages: en, pl
+Canonical: https://promptive.pl/.well-known/security.txt
+Policy: https://promptive.pl/
+Acknowledgments: https://promptive.pl/

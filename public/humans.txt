@@ -1,0 +1,16 @@
+/* TEAM */
+Product: Promptive
+Site: https://promptive.pl
+Contact: hello@promptive.pl
+Twitter: @promptforgeai
+Location: Poland
+
+/* THANKS */
+Anthropic (Claude), Google (Gemini), OpenAI (GPT) — model providers we orchestrate.
+TanStack, Vercel, Supabase, Stripe, Resend — infra we run on.
+
+/* SITE */
+Last update: 2026-08-06
+Language: Polish, English, German, French, Spanish, Italian, Dutch
+Standards: HTML5, Schema.org JSON-LD, IndexNow
+Software: TanStack Start + Vite + Nitro (Vercel preset)

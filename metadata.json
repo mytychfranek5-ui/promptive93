@@ -1,0 +1,6 @@
+{
+  "name": "PromptForge",
+  "description": "AI prompt studio and creative tools suite with claymorphism UI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

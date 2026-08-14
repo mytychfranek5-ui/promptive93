@@ -1,0 +1,56 @@
+# Promptive AI — https://promptive.pl
+# Allow all crawlers on public pages. Explicitly welcome AI crawlers so the
+# site can appear in ChatGPT browsing, Perplexity, Claude, Gemini and Bing
+# Copilot answers.
+
+User-agent: *
+Allow: /
+Disallow: /settings
+Disallow: /history
+Disallow: /favorites
+Disallow: /folders
+Disallow: /secret-tool
+Disallow: /secret-tools
+Disallow: /api/
+Disallow: /strona.zip
+
+# Explicit welcomes for AI answer engines — they read robots.txt and skip
+# sites that don't grant explicit permission.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+Sitemap: https://promptive.pl/sitemap.xml
+Sitemap: https://promptive.pl/rss.xml

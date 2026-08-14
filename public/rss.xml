@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Promptive AI — Updates</title>
+    <link>https://promptive.pl</link>
+    <description>Nowe narzędzia, funkcje i aktualizacje w Promptive AI — multi-agent studio promptów do Claude Code, Lovable, ChatGPT, Gemini, Cursor i Roblox Studio.</description>
+    <language>pl-PL</language>
+    <lastBuildDate>Thu, 06 Aug 2026 20:00:00 GMT</lastBuildDate>
+    <atom:link href="https://promptive.pl/rss.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://promptive.pl/favicon.png</url>
+      <title>Promptive AI</title>
+      <link>https://promptive.pl</link>
+    </image>
+    <item>
+      <title>Promptive AI — multi-agent prompt studio dostępne na promptive.pl</title>
+      <link>https://promptive.pl</link>
+      <guid isPermaLink="true">https://promptive.pl</guid>
+      <pubDate>Wed, 06 Aug 2026 20:00:00 GMT</pubDate>
+      <description>Promptive to nowe multi-agent studio promptów AI. 10 wyspecjalizowanych agentów generuje profesjonalne prompty do Claude Code, Lovable, ChatGPT, Google AI Studio, Cursor, Bolt, v0 i Roblox Studio. Free tier bez karty.</description>
+      <category>AI Tools</category>
+    </item>
+    <item>
+      <title>Nowe landing pages: ChatGPT, Gemini, Cursor prompt generators</title>
+      <link>https://promptive.pl/prompts/chatgpt</link>
+      <guid isPermaLink="true">https://promptive.pl/prompts/chatgpt</guid>
+      <pubDate>Wed, 06 Aug 2026 20:00:00 GMT</pubDate>
+      <description>Dedykowane generatory promptów dla ChatGPT (GPT-4o/5), Google Gemini 2.5 Pro i Cursor IDE. Każdy target ma tuningowany pipeline.</description>
+      <category>Product Update</category>
+    </item>
+    <item>
+      <title>Migracja: promtforge.tech → promptive.pl</title>
+      <link>https://promptive.pl</link>
+      <guid>https://promptive.pl#migration-2026-08-06</guid>
+      <pubDate>Wed, 06 Aug 2026 18:00:00 GMT</pubDate>
+      <description>Zmieniamy domenę na promptive.pl. Stara promtforge.tech nadal działa (308 redirect). Wszystkie linki, konta, subskrypcje pozostają bez zmian.</description>
+      <category>Announcement</category>
+    </item>
+  </channel>
+</rss>
